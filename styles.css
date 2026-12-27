@@ -99,7 +99,7 @@ button { cursor: pointer; }
   justify-content: center;
   justify-self: center;
 }
-.logo-candle-img { height: 50px; width: auto; display: block; object-fit: contain; }
+.logo-candle-img { height: 45px; width: auto; display: block; object-fit: contain; }
 
 .header-icons {
   display: flex;
@@ -211,10 +211,10 @@ button { cursor: pointer; }
 .hero-inner { position: relative; z-index: 2; padding: 54px 0; }
 .hero-text { max-width: 470px; }
 .hero-text-card {
-  background: rgba(252, 248, 243, 0.9);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(227, 212, 197, 0.85);
+  background: rgba(252, 248, 243, 0.1);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 12px;
   padding: 34px 36px;
   box-shadow: 0 14px 36px rgba(74, 51, 36, 0.1);
@@ -424,7 +424,7 @@ button { cursor: pointer; }
   .burger-btn { display: inline-flex; }
   .header-grid { position: relative; display: flex; justify-content: space-between; min-height: 58px; }
   .logo-lockup { position: absolute; left: 50%; transform: translateX(-50%); }
-  .logo-candle-img { height: 40px; }
+  .logo-candle-img { height: 45px; }
   .header-icons { gap: 12px; }
   .hero-fade { background: rgba(252,248,243,0.24); }
   .hero-inner { padding: 36px 0; text-align: center; }
