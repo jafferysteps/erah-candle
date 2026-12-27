@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erah Candle — Where Warmth and Light Meet</title>
+  <meta name="description" content="Handpoured candles, thoughtfully crafted to bring calm, comfort and a touch of beauty to your space." />
+  <link rel="icon" type="image/png" href="images/erah-candle-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <span>HANDPOURED CANDLES</span>
+    <span class="dot">&bull;</span>
+    <span>HANDMADE VESSELS</span>
+    <span class="dot">&bull;</span>
+    <span>THOUGHTFUL GIFTS</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <button class="burger-btn" id="burgerBtn" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#/" data-nav="home">Home</a>
+        <div class="shop-nav-wrap">
+          <a href="#/shop" class="shop-trigger" data-nav="shop">
+            Shop
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="shop-dropdown" role="menu">
+            <div class="dd-item has-sub">
+              <a href="#/shop" class="dd-parent">
+                <span>Vessel Candles</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg>
+              </a>
+              <div class="dd-sub">
+                <a href="#/shop">Glass Jar Candle</a>
+                <a href="#/shop">Ceramic Jar Candle</a>
+                <a href="#/terracotta">Terracotta Candles</a>
+                <a href="#/shop" class="dd-all">Shop All Vessel Candles</a>
+              </div>
+            </div>
+            <div class="dd-item has-sub">
+              <a href="#/shop" class="dd-parent">
+                <span>Decor Candles</span>
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg>
+              </a>
+              <div class="dd-sub">
+                <a href="#/shop">Floral Candle</a>
+                <a href="#/shop">Kids Candle</a>
+                <a href="#/shop">Pillar Candles</a>
+                <a href="#/shop" class="dd-all">Shop All Decor Candles</a>
+              </div>
+            </div>
+            <a href="#/product/tulip-candle-bouquet">Candle Bouquets</a>
+            <a href="#/shop">Gift Sets</a>
+            <a href="#/shop">Homeware</a>
+            <a href="#/shop" class="dd-all">Shop All Candles</a>
+          </div>
+        </div>
+        <a href="#/story" data-nav="story">Our Story</a>
+        <a href="#/workshops" data-nav="workshops">Workshops</a>
+      </nav>
+
+      <a href="#/" class="logo-lockup" aria-label="Erah Candle Home">
+        <img src="images/erah-candle-icon.png" alt="Erah Candle" class="logo-candle-img" />
+      </a>
+
+      <div class="header-icons">
+        <button class="h-icon" id="searchToggle" aria-label="Shop">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        </button>
+        <button class="h-icon" id="accountBtn" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.4-4 4.1-6 7.5-6s6.1 2 7.5 6"/></svg>
+        </button>
+        <button class="h-icon bag-icon" id="bagBtn" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="bag-dot" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Side Nav Drawer -->
+  <div class="overlay" id="navOverlay"></div>
+  <aside class="side-nav" id="sideNav">
+    <div class="side-head">
+      <img src="images/erah-candle-icon.png" alt="Erah Candle" style="height:36px;width:auto;" />
+      <button class="close-btn" id="closeNav">&times;</button>
+    </div>
+    <div class="sn-scroll">
+      <a href="#/" class="sn-link">Home</a>
+      <div class="sn-acc">
+        <button type="button" class="sn-acc-btn">
+          <span>Vessel Candles</span>
+          <span class="sn-plus">+</span>
+        </button>
+        <div class="sn-acc-panel">
+          <a href="#/shop" class="sn-sub">Glass Jar Candle</a>
+          <a href="#/shop" class="sn-sub">Ceramic Jar Candle</a>
+          <a href="#/terracotta" class="sn-sub">Terracotta Candles</a>
+          <a href="#/shop" class="sn-sub sn-all">Shop All Vessel Candles</a>
+        </div>
+      </div>
+      <div class="sn-acc">
+        <button type="button" class="sn-acc-btn">
+          <span>Decor Candles</span>
+          <span class="sn-plus">+</span>
+        </button>
+        <div class="sn-acc-panel">
+          <a href="#/shop" class="sn-sub">Floral Candle</a>
+          <a href="#/shop" class="sn-sub">Kids Candle</a>
+          <a href="#/shop" class="sn-sub">Pillar Candles</a>
+          <a href="#/shop" class="sn-sub sn-all">Shop All Decor Candles</a>
+        </div>
+      </div>
+      <a href="#/product/tulip-candle-bouquet" class="sn-link">Candle Bouquets</a>
+      <a href="#/shop" class="sn-link">Gift Sets</a>
+      <a href="#/shop" class="sn-link">Homeware</a>
+      <a href="#/story" class="sn-link">Our Story</a>
+      <a href="#/workshops" class="sn-link">Workshops</a>
+      <a href="#/policies" class="sn-link">Delivery &amp; Policies</a>
+    </div>
+  </aside>
+
+  <main id="app"></main>
+
+  <footer class="mini-footer">
+    <div class="container footer-row">
+      <span>&copy; 2024&ndash;2027 Erah Candle &middot; Karachi, Pakistan</span>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/erahcandle/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/search/top?q=Erah%20Candle" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@erahcandle" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://wa.me/923072858569" target="_blank" rel="noopener">+92 307 2858569</a>
+        <a href="#/policies">Delivery &amp; Policies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="side-head">
+      <h3>Your Bag</h3>
+      <button class="close-btn" id="closeCart">&times;</button>
+    </div>
+    <div class="cart-list" id="cartList"></div>
+    <div class="cart-bottom" id="cartBottom"></div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
