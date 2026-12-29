@@ -109,7 +109,7 @@
         <div class="container story-grid" style="grid-template-columns:1.05fr 0.95fr;">
           <div class="story-copy">
             <h2>Our Story</h2>
-            <p>Erah is a candle brand that celebrates the simple joys of life — the comfort of a warm space, the beauty of handmade things, and the calm that a soft light brings.</p>
+            <p>A dream that found its way to light. Started in June 2024 by Sarah Jafar in Karachi, ERAH has grown from one person&rsquo;s dream into a handmade candle world built with love.</p>
             <a href="#/story" class="text-link">LEARN MORE &nbsp;&rarr;</a>
           </div>
           <div class="story-photo"><img src="images/ig_51.jpg" alt="Lit floating daisy candle" /></div>
@@ -360,16 +360,21 @@
         <div class="container">
           <span class="hero-eyebrow">About Erah Candle</span>
           <h1>Our Story</h1>
-          <p>Built from a home table in Karachi, poured with warmth and care.</p>
+          <p>Founded in Karachi in June 2024, built by hand and heart.</p>
         </div>
       </section>
       <section class="story-band" style="background:var(--bg);">
-        <div class="container story-grid">
+        <div class="container story-grid" style="align-items:start;">
           <div class="story-photo" style="aspect-ratio:4/3;"><img src="images/ig_51.jpg" alt="Erah Candle craft" /></div>
           <div class="story-copy">
-            <h2>Where Warmth and Light Meet</h2>
-            <p>Erah is a candle brand that celebrates the simple joys of life — the comfort of a warm space, the beauty of handmade things, and the calm that a soft light brings.</p>
-            <p>Founded by Sarah Jaffery in Karachi in 2024, every candle is still poured, finished, and wrapped by hand in small batches.</p>
+            <h2>A dream that found its way to light.</h2>
+            <p>Hi, I&rsquo;m Sarah Jafar, a self-taught candle artist from Karachi. I&rsquo;ve always had a dream of building something of my own and I wanted the freedom to create, experiment, make mistakes, learn and shape something that truly belonged to me.</p>
+            <p>Somewhere along the way, the thought of starting my own business became more than just a dream. I began exploring different ideas, that&rsquo;s when I came across the world of candles, and something about it instantly caught my attention.</p>
+            <p>I started planning, learning and imagining what I could create. And in June 2024, that little dream took its first step into reality with the beginning of ERAH.</p>
+            <p>What started as one person&rsquo;s dream has slowly grown into a name recognized by thousands of people. Every creation, every order and every person who has supported this journey has become a part of our story.</p>
+            <p>ERAH is more than a business to me. It&rsquo;s a little world I&rsquo;ve built with my own hands, filled with ideas, creativity, lessons and countless memories.</p>
+            <p>And the most beautiful part? This journey is still unfolding.</p>
+            <p>With love,<br /><strong>The hands and heart behind ERAH.</strong></p>
             <a href="#/shop" class="cta-btn">SHOP ALL CANDLES &rarr;</a>
           </div>
         </div>
